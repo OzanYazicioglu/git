@@ -9,3 +9,5 @@
      feat: feature
      refactör : kodun iyileştirilmesi
      chore : gereksiz bi iş yapıldı comit attık -->
+
+     Ben Ozan
