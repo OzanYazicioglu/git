@@ -1,0 +1,11 @@
+    <!-- semantic version control
+     1.0.0
+     v1.0.0
+     1= çok önemli temeli değiştirecel bi işlem yapıldığını gösterir
+     1.0=yeni özellik geldğini gösterir
+     1.0.1=küçük irili ufaklı hataların giderildiğini gösterir
+     converational coomits :
+     fix:bug fix
+     feat: feature
+     refactör : kodun iyileştirilmesi
+     chore : gereksiz bi iş yapıldı comit attık -->
